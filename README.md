@@ -1,109 +1,61 @@
-# 👋 Hi, I'm **Rarestardev**
+# Hi, I'm Rarestardev 👋
 
-### 🚀 Senior Android Developer | Kotlin • Java • Jetpack Compose
+### Senior Android Developer · Kotlin · Java · Jetpack Compose
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=3DDC84&center=true&vCenter=true&width=750&lines=Android+Developer;Jetpack+Compose+Developer;Android+TV+Developer;Media+%26+Streaming+Expert;Clean+Architecture+Enthusiast;Open+Source+Developer" />
+I build reliable, maintainable Android applications with a focus on **Android TV, media playback, and streaming**. I enjoy working on performance-sensitive features, clean architecture, and reusable libraries that solve real engineering problems.
 
----
-
-## 💫 About Me
-
-I'm a **Senior Android Developer** focused on building modern, scalable, and high-performance applications.
-
-My main areas of expertise are:
-
-* 📱 Android & Jetpack Compose
-* 📺 Android TV
-* 🎬 Media3 / ExoPlayer & Video Streaming
-* 🏗 Clean Architecture & Modular Design
-* ⚡ Performance & Concurrency
-* 📦 Android Libraries & Open Source
-
-I enjoy solving complex engineering problems and building reusable solutions for developers.
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A7B83?style=flat-square)](https://rarestar.kavix-team.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-Rarestardev-181717?style=flat-square&logo=github)](https://github.com/Rarestardev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/Rarestardev)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=flat-square&logo=telegram)](https://t.me/Rarestardev)
 
 ---
 
-## 🛠 Tech Stack
+## About
 
-**Languages**
+- Developing Android applications with **Kotlin and Java**.
+- Building modern interfaces with **Jetpack Compose** and Material 3.
+- Working with **Android TV**, media players, and adaptive video streaming.
+- Applying **Clean Architecture**, MVVM, modular design, and SOLID principles.
+- Interested in Android infrastructure, developer tooling, and open-source libraries.
 
-Kotlin • Java • Dart
+## Core Technologies
 
-**Android**
+| Area | Technologies |
+|---|---|
+| Languages | Kotlin, Java, Dart |
+| Android UI | Jetpack Compose, Material 3, XML, Android TV |
+| Architecture | Clean Architecture, MVVM, MVI, SOLID, Multi-module |
+| Async & Background Work | Coroutines, Flow, RxJava, WorkManager, Services |
+| Networking | Retrofit, OkHttp, Ktor, REST APIs, WebSocket |
+| Data | Room, SQLite, DataStore |
+| Media | Media3, ExoPlayer, HLS, M3U8, VOD, adaptive streaming |
+| Tools | Android Studio, IntelliJ IDEA, Git, GitHub, Postman |
 
-Jetpack Compose • Material 3 • Android TV • Media3 • ExoPlayer • XML • Navigation
+## Featured Projects
 
-**Architecture**
+### [TurboDownloader](https://github.com/Rarestardev/TurboDownloader)
+A Kotlin Android download manager library designed for reliable background and concurrent downloads.
 
-Clean Architecture • MVVM • MVI • SOLID • Design Patterns • Modular Architecture
+- Download queue with pause, resume, and cancellation support.
+- Persistent download state with Room.
+- Networking powered by OkHttp and asynchronous processing with Coroutines.
+- Built to be reusable and integrated into Android applications.
 
-**Backend & Networking**
+### [Magnetic Player](https://github.com/Rarestardev/Magnetic_Player)
+An Android music player built with Java and MVVM.
 
-Retrofit • OkHttp • Ktor • REST API • WebSocket • Firebase • Supabase
+- Local music library and playlist management.
+- Background playback and notification controls.
+- Room and RxJava integration.
 
-**Database & Storage**
+### [RonakFilm](https://github.com/Rarestardev/RonakFilm)
+Professional Android and Android TV video-streaming application experience, including media playback and TV-focused user experiences.
 
-Room • SQLite • DataStore • SharedPreferences • Encryption
+## Current Interests
 
-**Concurrency**
-
-Coroutines • Flow • RxJava • WorkManager • Background Services
-
-**Media**
-
-ExoPlayer • HLS • M3U8 • VOD • Adaptive Streaming • Multi Audio • Multi Subtitle
-
-**Tools**
-
-Android Studio • IntelliJ IDEA • Git • GitHub • GitLab • Postman
-
----
-
-## 🔥 Areas of Expertise
-
-* Android Application Development
-* Android TV Applications
-* Video Player & Streaming
-* Download Managers
-* Performance Optimization
-* Offline-First Applications
-* Secure Applications
-* Custom Compose Components
-* Scalable Android Architecture
-* Open Source Libraries
+Android platform engineering · Jetpack Compose · Android TV · Media3 · Streaming performance · Reusable libraries · Open source
 
 ---
 
-## 📦 Open Source
-
-I build and maintain reusable Android libraries focused on:
-
-📥 Download Engines
-📺 Android TV Components
-🎬 Media & Streaming
-🎨 Compose UI Components
-⚡ Performance & Networking
-
----
-
-## 🎯 Current Focus
-
-**Jetpack Compose • Android TV • Media3 • Streaming • Performance • Open Source • Modular Architecture**
-
----
-
-## 🌎 Connect With Me
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)](https://github.com/Rarestardev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/Rarestardev)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge\&logo=telegram)](https://t.me/Rarestardev)
-
----
-
-<div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-**Building clean, scalable and high-performance Android experiences.**
-
-</div>
+*Always learning, building, and improving the Android ecosystem.*
