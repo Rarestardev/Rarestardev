@@ -4,7 +4,6 @@
 
 I build reliable, maintainable Android applications with a focus on **Android TV, media playback, and streaming**. I enjoy working on performance-sensitive features, clean architecture, and reusable libraries that solve real engineering problems.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A7B83?style=flat-square)](https://rarestar.kavix-team.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-Rarestardev-181717?style=flat-square&logo=github)](https://github.com/Rarestardev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/Rarestardev)
 [![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=flat-square&logo=telegram)](https://t.me/Rarestardev)
