@@ -56,9 +56,6 @@ Professional Android and Android TV video-streaming application experience, incl
 Android platform engineering · Jetpack Compose · Android TV · Media3 · Streaming performance · Reusable libraries · Open source
 
 
-## [Achievements](https://github.com/Rarestardev?tab=achievements)
-
-Explore my GitHub achievements and contribution milestones on my [GitHub profile](https://github.com/Rarestardev?tab=achievements).
 
 ---
 
